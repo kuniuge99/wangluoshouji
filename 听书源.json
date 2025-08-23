@@ -1,0 +1,370 @@
+[
+  {
+    "bookSourceGroup" : "听书 书源",
+    "ruleExplore" : {
+
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : "$.src\n@js:\nvar v = result.split(\"*\"),\r\n \t\t\t\tstr = '';\nfor (var i = 0, n = v.length; i < n; i++) {\r\n \t\t\t\tstr += String.fromCharCode(v[i]);\r\n \t\t\t}\nstr",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "@js:\nurl = \"https:\/\/m.ting275.com\/pc\/index\/search.html\";\njava.put('url', String(url + \"?\" +\"keyword=\"+key+\"&page=\"+page))",
+    "ruleSearch" : {
+      "author" : ".broadcaster@textNodes##\\d.*",
+      "bookList" : "<js>\nif(result.search(\/trk_jschal_js\/)>=0){\ncookie.removeCookie(source.bookSourceUrl)\nvar x=java.get(\"url\")\njava.webView(null,x,null);\nresult=java.ajax(x);\n  if(result.search(\/trk_jschal_js\/)>=0){\n\t  java.startBrowserAwait(x,\"验证\");\n\t  result=java.ajax(x);\n\t  }\n\t}\n\tresult\n<\/js>.list-wrapper a",
+      "wordCount" : "{{@@.broadcaster@textNodes##.*\\s}}℃",
+      "intro" : ".desc@text",
+      "coverUrl" : "img@src",
+      "kind" : ".status@text&&span.3@text##\\|",
+      "bookUrl" : "a.0@href",
+      "name" : "h2@textNodes"
+    },
+    "loginCheckJs" : "cookie.removeCookie(source.getKey())\nresult",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "coverUrl" : "img@src",
+      "author" : ".extra.2:1@text##\\n##\/",
+      "kind" : ".extra .text.0:3:4@text",
+      "intro" : ".book-intro@text##(^|[。！？]+[”」）】]?)##$1<br>",
+      "name" : "h2@text",
+      "lastChapter" : ".num@text"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "text",
+      "chapterUrl" : "href\n@js:\nid=result.match(\/(\\d+)\\\/(\\d*)\/);\n\nt=Math.round(new Date()\/1000);\n\nurl=\"https:\/\/m.ting275.com\/pc\/index\/getchapterurl\/bookId\/\"+id[1]+\"\/chapterId\/\"+id[2]+\"\/timestamp\/\"+t+\".html\";",
+      "chapterList" : ".book-list a"
+    },
+    "bookSourceUrl" : "https:\/\/m.ting275.com\/",
+    "key" : "https:\/\/m.ting275.com\/",
+    "lastUpdateTime" : 1721098646027,
+    "customOrder" : 1128,
+    "bookSourceType" : 1,
+    "enabled" : true,
+    "header" : " {\"User-Agent\":  \"Mozilla\/5.0 (Linux; Android 10; Redmi Note 8 Build\/PKQ1.190616.001; wv) AppleWebKit\/537.36 (KHTML, like Gecko) Version\/4.0 Chrome\/74.0.3729.186 Mobile Safari\/537.36\", \"Referer\":\"https:\/\/m.ting275.com\/\"}",
+    "variableComment" : "",
+    "bookSourceComment" : "",
+    "bookSourceName" : "唯美听书",
+    "respondTime" : 8584,
+    "exploreUrl" : "玄幻奇幻::\/category\/6\/2\/{{page}}.html\n都市言情::\/category\/7\/2\/{{page}}.html\n宫斗女频::\/category\/8\/2\/{{page}}.html\n官场商战::\/category\/9\/2\/{{page}}.html\n武侠仙侠::\/category\/10\/2\/{{page}}.html\n刑侦推理::\/category\/11\/2\/{{page}}.html\n探险科幻::\/category\/12\/2\/{{page}}.html\n重生穿越::\/category\/13\/2\/{{page}}.html\n恐怖惊悚::\/category\/14\/2\/{{page}}.html\n文学历史::\/category\/15\/2\/{{page}}.html\n两性情感::\/category\/49\/2\/{{page}}.html\n网游竞技::\/category\/50\/2\/{{page}}.html\n相声评书::\/category\/51\/2\/{{page}}.html",
+    "enabledCookieJar" : false,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "听书 书源",
+    "ruleExplore" : {
+      "author" : "anchorName",
+      "bookList" : "$..albums.*",
+      "wordCount" : "@js:if({{$.isFinished}}==1){if({{$.isPaid}}){'已完结💰'}else{'已完结'}}else{if({{$.isPaid}}){'连载💰'}else{'连载'}}",
+      "intro" : "收听{$.playCount}  共{$.trackCount}章",
+      "coverUrl" : "coverPath",
+      "bookUrl" : "link@js:\"http:\/\/mobile.ximalaya.com\/mobile\/others\/ca\/album\/track\/\" + result.split('\/')[2]+'\/true\/1\/200'",
+      "name" : "title"
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : "@js:baseUrl",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "https:\/\/www.ximalaya.com\/revision\/search?core=album&spellchecker=true&rows=20&condition=relation&device=iPhone&fq=&paidFilter=false&kw={{key}}&page={{page}}",
+    "ruleSearch" : {
+      "author" : "$.nickname",
+      "bookList" : "$..docs.*",
+      "wordCount" : "播放数{$.play}  共{$.tracks}集",
+      "intro" : "$.intro",
+      "coverUrl" : "$.cover_path",
+      "kind" : "$.category_title&&$.tags",
+      "bookUrl" : "$.url@js:\"http:\/\/mobile.ximalaya.com\/mobile\/others\/ca\/album\/track\/\" + result.split('\/')[2]+'\/true\/1\/200'",
+      "name" : "$.title"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "intro" : "$.album.intro"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterUrl" : "playPathAacv224||playPathAacv164||playUrl64||playUrl32",
+      "chapterList" : "$.tracks.list",
+      "nextTocUrl" : "@js:\nbaseUrl = String(baseUrl).split('1\/200')[0];\nlist = [];\npage=JSON.parse(String(result)).tracks.maxPageId\nfor(var i = 2; i < 10; ++i){\nlist.push(String(baseUrl +i+\"\/200\"));\n}\nlist",
+      "chapterName" : "title"
+    },
+    "bookSourceUrl" : "https:\/\/www.ximalaya.com已校验",
+    "key" : "https:\/\/www.ximalaya.com已校验",
+    "lastUpdateTime" : 1721097339845,
+    "customOrder" : 10834,
+    "bookSourceType" : 1,
+    "enabled" : true,
+    "header" : "",
+    "variableComment" : "",
+    "bookSourceComment" : "By暴风雪+乃星补加发现",
+    "bookSourceName" : "喜马拉雅",
+    "respondTime" : 5474,
+    "exploreUrl" : "❀                             广 播 剧                             ❀::https:\/\/www.ximalaya.com\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=\n 架 空 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=jiakong日韩::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=reci506\n 都 市 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=dushi\n 校 园 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=xiaoyuan\n 武 侠 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=wuxia\n 仙 侠 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=xianxia\n 奇 幻 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=qihuan\n 玄 幻 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=xuanhuan\n 科 幻 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=kehuan\n 悬 疑 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=xuanyi\n 推 理 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=tuili\n 历 史 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=lishi\n 职 场 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=zhichang\n 同 人 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=tongrenwen\n 游 戏 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=youxi\n 爆 笑 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=baoxiao\n 脑 洞 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=naodong\n 日 漫 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=riman\n 萌 系 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=mengxi\n 恋 爱 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=lianai\n 纯 爱 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci1367\n  玛 丽 苏  ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=malisu\n 霸道总裁 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=badaozongcai\n 虚拟偶像 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=xuniouxiang\n 现代言情 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci546\n 古风言情 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci52\n 画风清奇 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=huafengqingqi\n 民间故事 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=minjiangushi\n  全 年 龄  ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci54\n 有声漫画 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci1357\n 会员专区 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci1664\n 心动剧场 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci1660\n 国风剧场 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci1661\n 尖叫剧场 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci1662\n月上新周播剧::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=guangbojv&subcategory=reci1198\n\n❀                             有 声 书                             ❀::https:\/\/www.ximalaya.com\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=\n\n 文 学 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=wenxue\n 生 活 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=shenghuo\n 教 材 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=jiaocai\n 经 典 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=jingdian\n 童 书 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=tongshu\n 成 长 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=lizhi\n 社 科 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=sheke\n 商 业 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=shangye\n外文 • 原版::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=yingwenyuanban\n期刊::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=qikanzazhi\n历史::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci234\n传记::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1692\n\n 网络小说 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1173\n 言情女生 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci231\n 悬疑推理 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci232\n 都市重生 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci235\n 历史纵横 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1195\n 仙侠幻想 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1196\n 豪门恋情 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1530\n 古风言情 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1531\n 宫闱宅斗 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1532\n 王牌强档 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1264\n 有声漫画 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1351\n 出版小说 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1359\n 女生最爱 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci346\n 男生最爱 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci348\n 免费精选 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1533\n 新品限免 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1477\n 会员上新 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1518\n 爆更小说 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1069\n\n QQ  阅读 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci22\n 读客图书 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci23\n 果麦文化 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci24\n 中信书院 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci646\n 博集新媒 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci26\n 磨铁阅读 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci394\n  蓝 狮 子  ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci419\n 华章图书 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci650\n 文学名著 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1157\n 历史专区 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1158\n 国学经典 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1159\n 历史经典 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1370\n 三体科幻 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1697\n 重磅新品 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1698\n\n 听书指南 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1449\n大家都在听::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1521\n大家都在追::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1529\n大剧必听榜::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1051\n会员有声小说::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1055\n畅销书-限时免费::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=youshengshu&subcategory=reci1693\n\n❀                               音   乐                               ❀::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue\n\n 古 风 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=gufeng\n 流 行 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=liuxing\n 欧 美 ::https:\/\/www.ximalaya.com\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=reci507\n 古  典 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=mr8t41\n 动 漫 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=anime\n 老 歌 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=reci117\n 翻 唱 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=reci125\n轻音乐::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=qingyinyue\n 日 韩 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=reci506\n 催 眠 ::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=reci322\n影视原声::\/revision\/category\/queryCategoryPageAlbums?meta=&sort=0&page={{page}}&perPage=30&category=yinyue&subcategory=yingshiyuansheng\n",
+    "enabledCookieJar" : false,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "听书 书源",
+    "ruleExplore" : {
+      "coverUrl" : "$.bookImage",
+      "author" : "$.bookAnchor",
+      "bookUrl" : "\/listen\/apptingchina\/book?bookId={$.id}",
+      "bookList" : "$.data.list",
+      "intro" : "$.bookDesc",
+      "name" : "$.bookTitle"
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : "$.src",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "https:\/\/app.365ting.com\/listen\/apptingchina\/appSearch?search={{key}}",
+    "ruleSearch" : {
+      "author" : "bookAnchor",
+      "bookList" : "$.data.bookData",
+      "wordCount" : "count",
+      "intro" : "bookDesc",
+      "coverUrl" : "bookImage",
+      "bookUrl" : "\/listen\/apptingchina\/book?bookId={$.id}",
+      "name" : "bookTitle"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "coverUrl" : "$.data.bookData.bookImage",
+      "author" : "$.data.bookData.bookAnchor",
+      "kind" : "$.data.bookData.categoryName",
+      "intro" : "$.data.bookData.bookDesc",
+      "name" : "$.data.bookData.bookTitle",
+      "tocUrl" : "\/listen\/apptingchina\/chapter?size=30&page=1&sort=asc&bookId={$.data.bookData.id}"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterUrl" : "<js>\nvar timestamp=Math.round(new Date());\n\/\/java.log(\"timestamp:\"+timestamp);\nvar addItParapet=java.md5Encode(\"\"+timestamp+\"C97y8JZWFpGIarkd\");\naddItParapet=java.md5Encode(\"\"+addItParapet+\"C97y8JZWFpGIarkd\");\n\/\/java.log(\"addItParapet:\"+addItParapet);\njava.put(\"timestamp\",timestamp);\njava.put(\"addItParapet\",addItParapet);\n<\/js>\n\n\/listen\/apptingchina\/AppGetChapterUrl2023?timeStamp={{java.get(\"timestamp\")}}&chapterId={{$.chapterId}}&uid=&addItParapet={{java.get(\"addItParapet\")}}&bookId={{$.bookId}}",
+      "chapterList" : "$.data.list",
+      "nextTocUrl" : "<js>\nvar res=JSON.parse(result);\nvar pageNo=Number(res.data.pageNo);\nif(res.data.list.length>0){\n\t  java.put(\"bookId\",res.data.list[0].bookId);\n\t  java.put(\"pageNo\",pageNo+1);\n\t}\n<\/js>\n\/listen\/apptingchina\/chapter?size=30&page={{java.get(\"pageNo\")}}&sort=asc&bookId={{java.get(\"bookId\")}}",
+      "updateTime" : "uploadDate",
+      "chapterName" : "title"
+    },
+    "bookSourceUrl" : "https:\/\/app.365ting.com",
+    "key" : "https:\/\/app.365ting.com",
+    "lastUpdateTime" : 1721186414911,
+    "customOrder" : 7814,
+    "bookSourceType" : 1,
+    "enabled" : true,
+    "header" : "{\r\n    \"User-Agent\": \"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/77.0.3865.120 Safari\/537.36\",\r\n    \"Accept-Language\":\"zh-CN,zh;q=0.9\"\r\n}",
+    "variableComment" : "",
+    "bookSourceComment" : "",
+    "bookSourceName" : "安听中床",
+    "respondTime" : 38185,
+    "exploreUrl" : "[\n{\"title\":\"热门推荐\",\"url\":\"\/listen\/apptingchina\/hotRecommendList?activityId=12&size=10&page={{page}}\"},\n           {\"title\":\"玄幻奇幻\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=6\"},\n{\"title\":\"都市言情\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=7\"},\n{\"title\":\"宫斗女频\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=8\"},\n{\"title\":\"官场商战\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=9\"},\n{\"title\":\"武侠仙侠\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=10\"},\n{\"title\":\"刑侦推理\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=11\"},\n{\"title\":\"探险科幻\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=12\"},\n{\"title\":\"重生穿越\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=13\"},\n{\"title\":\"恐怖惊悚\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=14\"},\n{\"title\":\"文学历史\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=15\"},\n{\"title\":\"两性情感\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=49\"},\n{\"title\":\"网游竞技\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=50\"},\n{\"title\":\"相声评书\",\"url\":\"\/listen\/apptingchina\/categoryList?size=10&page={{page}}&categoryId=51\"}\n]",
+    "enabledCookieJar" : true,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "听书 书源",
+    "ruleExplore" : {
+      "coverUrl" : "$..pic_large_url",
+      "bookUrl" : "https:\/\/fm.music.xiaomi.com{$..request_url}",
+      "kind" : "$..subtitle",
+      "bookList" : "$.children",
+      "intro" : "$..intro",
+      "name" : "$.data..name"
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : "",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "null",
+    "ruleSearch" : {
+
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "coverUrl" : "$..cover_url",
+      "intro" : "$..intro",
+      "name" : "$..channel_name"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "$.channel_name",
+      "chapterUrl" : "http:\/\/lhttp.qingting.fm\/live\/{$..qt_channel_id}\/64k.mp3",
+      "chapterList" : "$..list.*"
+    },
+    "bookSourceUrl" : "https:\/\/fm.music.xiaomi.com\/fm",
+    "key" : "https:\/\/fm.music.xiaomi.com\/fm",
+    "lastUpdateTime" : 1720590666999,
+    "customOrder" : -5065,
+    "bookSourceType" : 1,
+    "enabled" : true,
+    "header" : "{\n  \"User-Agent\": \"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/81.0.4044.138 Safari\/537.36\"\n}",
+    "variableComment" : "",
+    "bookSourceComment" : "\/\/ Error: 搜索失效",
+    "bookSourceName" : "小米广播（电视）",
+    "respondTime" : 180416,
+    "exploreUrl" : "浙江台::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/377?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n新疆::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/400?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n陕西::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/394?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n四川::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/393?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n云南::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/392?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n重庆::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/391?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n贵州::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/390?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n海南::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/389?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n广西::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/388?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n广东::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/387?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n湖南::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/386?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n湖北::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/385?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n福建::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/384?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n河南::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/383?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n江西::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/382?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n山东::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/381?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n安微::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/380?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n黑龙江::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/379?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n吉林::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/378?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n江苏台::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/376?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n辽宁::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/375?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n内蒙古::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/374?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n河北台::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/371?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n山西台::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/373?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n国家台::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/370?pageType=%2Ffm_broadcast_list%2F%E5%B9%BF%E6%92%AD%2F%E5%9B%BD%E5%AE%B6%E5%8F%B0&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=2a57df4bf0b8a5e428b079783f529eeddac4f39d&nonce=9213596406902170431&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n音乐台::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/404?pageType=%2Ffm_broadcast_list\/广播\/交通台&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=95a7b18a89cb3419d1b54658f25216aec5d4df21&nonce=-5530817897123709456&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false\n资讯广播::https:\/\/fm.music.xiaomi.com\/fm\/v1\/category\/channel\/397?pageType=%2Ffm_broadcast_list%2F%E5%B9%BF%E6%92%AD%2F%E8%B5%84%E8%AE%AF%E5%8F%B0&version_info=%7B%22apk_version%22%3A%22230%22%2C%22apk_version_name%22%3A%221.0.230%22%2C%22device%22%3A%22platina%22%2C%22language%22%3A%22zh_CN%22%2C%22sys_verversion%22%3A%229_V10.3.7.0.PDTCNXM%22%7D&sign=bdabdf5fe65fe58bc800c2bcd9c3658e1847da6b&nonce=-5845902009413785201&i=37828e023677ad6e78e96f1c8506e8c4&oaid=56fbb3561e299e40&oaid_imei_both_have=true&ui_version=87&is_pad=false&miui_version=V10&package_name=com.miui.fm&support_fmservice=false",
+    "enabledCookieJar" : false,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "听书 书源",
+    "ruleExplore" : {
+      "coverUrl" : "img@src",
+      "bookUrl" : "href",
+      "bookList" : ".list-wrapper@ul@a",
+      "intro" : "class.broadcaster@span.-1@text&&class.desc@text",
+      "name" : "class.name@textNodes"
+    },
+    "weight" : 196,
+    "ruleContent" : {
+      "content" : "<js>result<\/js>",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : ".*\\.(mp3|m4a).*",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "http:\/\/m.6yueting.com\/search\/index\/search?content={{key}}&type=1&pageNum=1&pageSize=40",
+    "ruleSearch" : {
+      "coverUrl" : "http:\/\/img.6yueting.com:20001\/{$.coverUrlLocal}",
+      "author" : "{$.broadcaster}\n演播：{$.author}",
+      "bookUrl" : "\/list\/{$.code}",
+      "bookList" : "$..content[*]",
+      "intro" : "采集时间：{$.cdate}\n更新时间：{$.udate}\n简介：{$.descXx}",
+      "name" : "$.name##<span style=\"color:red\">|<\/span>"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "intro" : "class.extra update-time@text&&class.book-intro tab-cont@text",
+      "author" : ".text.2@text&&class.extra.1@text",
+      "lastChapter" : ".text.3@text"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "text",
+      "chapterUrl" : "href@js:result+',{webView:“true”}'",
+      "chapterList" : "class.book-list clearfix@a"
+    },
+    "bookSourceUrl" : "http:\/\/m.6yueting.com",
+    "key" : "http:\/\/m.6yueting.com",
+    "lastUpdateTime" : 1721098039210,
+    "customOrder" : 3913,
+    "bookSourceType" : 1,
+    "enabled" : true,
+    "header" : "{\"User-Agent\":\"Mozilla\/5.0 (Linux; Android 10; SAMSUNG SM-A705XC) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/106.0.5249.118 Mobile Safari\/537.36\"}",
+    "variableComment" : "",
+    "bookSourceComment" : "\/\/用不了自己修改ua(进入修改成手机(ua)百度就可以 (ua生成器)\n\/\/dy@天天的鸟蛋蛋 (自)",
+    "bookSourceName" : "月听书网",
+    "respondTime" : 4498,
+    "exploreUrl" : "[{\"title\":\"合集分类\",\"url\":\"\/ys\/t0\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"玄幻奇幻\",\"url\":\"\/ys\/t1\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"修真武侠\",\"url\":\"\/ys\/t2\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"恐怖灵异\",\"url\":\"\/ys\/t3\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"古今言情\",\"url\":\"\/ys\/t4\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"穿越重生\",\"url\":\"\/ys\/t5\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"粤语古仔\",\"url\":\"\/ys\/t6\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"网游小说\",\"url\":\"\/ys\/t7\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"评书大全\",\"url\":\"\/ys\/t8\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"相声小品\",\"url\":\"\/ys\/t9\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"百家讲坛\",\"url\":\"\/ys\/t10\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"通俗文学\",\"url\":\"\/ys\/t11\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"历史纪实\",\"url\":\"\/ys\/t12\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"军事\",\"url\":\"\/ys\/t13\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"悬疑推理\",\"url\":\"\/ys\/t14\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"官场商战\",\"url\":\"\/ys\/t15\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"儿童读物\",\"url\":\"\/ys\/t16\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"广播剧\",\"url\":\"\/ys\/t17\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"ebc5系列\",\"url\":\"\/ys\/t18\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"健康养生\",\"url\":\"\/ys\/t20\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"教材\",\"url\":\"\/ys\/t21\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"外文原版\",\"url\":\"\/ys\/t22\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"期刊头条\",\"url\":\"\/ys\/t23\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"戏曲\",\"url\":\"\/ys\/t24\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"脱口秀\",\"url\":\"\/ys\/t27\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}},{\"title\":\"都市言情\",\"url\":\"\/ys\/t28\/o1\/p{{page}}\",\"style\":{\"layout_flexBasisPercent\":0.25}}]",
+    "enabledCookieJar" : true,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "听书 书源",
+    "ruleExplore" : {
+      "author" : "tag.p.2@text",
+      "bookList" : ".bx_channel_test",
+      "lastChapter" : "tag.p.0@text",
+      "intro" : "tag.p.3@text",
+      "coverUrl" : "img@src",
+      "bookUrl" : "tag.a@href",
+      "name" : "tag.a@title"
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : "<js>result<\/js>",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : ".*\\.(mp3|m4a).*",
+      "imageDecode" : "",
+      "imageStyle" : "0"
+    },
+    "loginUrl" : "",
+    "searchUrl" : "\/so.asp,{\n  \"body\": \"searchword={{key}}&Submit=++\",\n  \"charset\": \"GB2312\",\n  \"method\": \"POST\"\n}",
+    "ruleSearch" : {
+      "author" : "tag.dd.1@text",
+      "bookList" : "class.ItemListbody@ul@li",
+      "lastChapter" : "tag.dd.2@text",
+      "intro" : "tag.dd.9@text",
+      "coverUrl" : "img@src",
+      "kind" : "tag.dd.3@text&&tag.dd.7@text",
+      "bookUrl" : "tag.a.1@href",
+      "name" : "tag.span@text"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "coverUrl" : ".content_right img@src",
+      "author" : ".content_center@tag.a.1@text",
+      "kind" : ".content_center@tag.a.2@text",
+      "intro" : ".txtbox@html",
+      "name" : ".content_title@tag.h1@text##有声小说",
+      "lastChapter" : ".playlist@tag.a.-1@text"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "text",
+      "chapterUrl" : "href##$##,{\"webView\":true}",
+      "chapterList" : ".playlist li a"
+    },
+    "bookSourceUrl" : "http:\/\/www.ychy.org",
+    "key" : "http:\/\/www.ychy.org",
+    "lastUpdateTime" : 1721098066725,
+    "customOrder" : 628,
+    "bookSourceType" : 1,
+    "enabled" : true,
+    "header" : "",
+    "variableComment" : "",
+    "bookSourceComment" : "\/\/ Error: 搜索失效\n\nhttp:\/\/www.ychy.com\n",
+    "bookSourceName" : "海洋听书",
+    "respondTime" : 185628,
+    "exploreUrl" : "盗墓探险::\/list\/45<,_{{page}}>.html\n官场刑侦::\/list\/14<,_{{page}}>.html\n网络玄幻::\/list\/52<,_{{page}}>.html\n历史军事::\/list\/15<,_{{page}}>.html\n人物传记::\/list\/16<,_{{page}}>.html\n儿童读物::\/list\/4<,_{{page}}>.html\n恐怖悬疑::\/list\/17<,_{{page}}>.html\n都市言情::\/list\/13<,_{{page}}>.html\n职场商战::\/list\/81<,_{{page}}>.html\n传统武侠::\/list\/12<,_{{page}}>.html\n相声戏曲::\/list\/7<,_{{page}}>.html\n百家讲坛::\/list\/32<,_{{page}}>.html\n经典评书::\/list\/3<,_{{page}}>.html\n 广 播 剧 ::\/list\/18<,_{{page}}>.html\n文艺戏曲::\/list\/53<,_{{page}}>.html",
+    "enabledCookieJar" : true,
+    "bookUrlPattern" : "http:\/\/www.ychy.com\/book\/\\d+.html"
+  }
+]

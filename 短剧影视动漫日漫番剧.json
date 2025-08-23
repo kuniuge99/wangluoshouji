@@ -1,0 +1,397 @@
+[
+    {"bookSourceName": "花子动漫", "bookSourceType": 0, "bookSourceUrl": "https://www.huazidm.com", "customOrder": 1, "enabled": true, "enabledCookieJar": true, "enabledExplore": true, "exploreUrl": "[\n  {\n    \"title\": \"连载动画\",\n    \"url\": \"\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 1\n    }\n  },\n  {\n    \"title\": \"最新\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=20&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=time&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"最热\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=20&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=hits&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"评分\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=20&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=score&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"TV动画\",\n    \"url\": \"\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 1\n    }\n  },\n  {\n    \"title\": \"最新\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=1&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=time&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"最热\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=1&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=hits&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"评分\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=1&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=score&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"剧场动画\",\n    \"url\": \"\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 1\n    }\n  },\n  {\n    \"title\": \"最热\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=2&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=hits&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"评分\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=2&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=score&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"美漫动画\",\n    \"url\": \"\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 1\n    }\n  },\n  {\n    \"title\": \"最新\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=4&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=time&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"最热\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=4&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=hits&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"评分\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=4&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=score&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"特摄剧场\",\n    \"url\": \"\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 1\n    }\n  },\n  {\n    \"title\": \"最新\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=3&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=time&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"最热\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=3&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=hits&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  },\n  {\n    \"title\": \"评分\",\n    \"url\": \"/index.php/ds_api/vod,{\\\"body\\\":\\\"type=3&class=&area=&year=&lang=&version=&state=&letter=&time=&level=0&weekday=&by=score&page={{page}}\\\",\\\"method\\\":\\\"POST\\\"}\",\n    \"style\": {\n      \"layout_flexGrow\": 1,\n      \"layout_flexBasisPercent\": 0.25\n    }\n  }\n]", "header": "{\"User-Agent\":\"Mozilla/5.0 (Linux; U; Android 13; zh-Hans-CN; PFJM10 Build/TP1A.220905.001) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.4896.58 Quark/6.13.6.581 Mobile Safari/537.36\"}", "lastUpdateTime": 1747121669378, "loginCheckJs": "var src = result.url()\nif (src.match(/vodsearch/)) {\nlet url = \"https://www.huazidm.com/index.php/ajax/verify_check?type=search&verify={{java.getVerificationCode('https://www.huazidm.com/verify/index.html')}}\"\njava.ajax(url)\nresult=java.connect(src)\n}\nresult", "respondTime": 180000, "ruleBookInfo": {"intro": "<js>\nlist=java.getElements(\".vod-playerUrl\").toArray();\nintro=java.getElements('.small-text').html();\ntext='';\nfor(i in list){\ntext=text+'【'+i+'】'+String(list[i].html()).replace(//,\"\")+'\\n';\n}\nxu=(book.getVariable(\"custom\")==null||book.getVariable(\"custom\")==\"\")?\"0\":book.getVariable(\"custom\");\nlaiyuan='当前来源【'+xu+'】';\nresult='换源列表（点击设置书籍变量，输入序号，确认后刷新，可更改对应的源，默认为0）\\n'+text+'\\n'+laiyuan+'\\n--------------\\n'+intro\n</js>"}, "ruleContent": {"content": "@js:\na = src.match(/\\},\"url\":\"(.*)\",\"url\\_next/)[1]\nb = unescape(java.base64Decode(a))\nurl = \"https://play.huazidm.xyz/?url=\" + b\nif(book.durChapterIndex == chapter.index) {\njava.startBrowser(url,chapter.title);\njava.toast('正在加载视频...');\nresult = ' \\n\\n【刷新正文】跳转播放\\n不要相信且不要点击视频里的任何广告，误触后请立即返回\\n🔗直链:\\n' + url}else {\n\n result = ' \\n\\n【刷新正文】跳转播放\\n不要相信且不要点击视频里的任何广告，误触后请立即返回\\n🔗直链:\\n' + url \n}\n"}, "ruleExplore": {"bookList": "list[*]", "bookUrl": "/vodplay/{{$.vod_id}}-1-1.html", "coverUrl": "vod_pic", "intro": "vod_blurb", "kind": "{{$.vod_tag##<.*>(.*)<.*>##$1}}\n{{$.vod_douban_score}}分\n{{$.vod_remarks}}", "name": "vod_name"}, "ruleSearch": {"author": "a.3@text", "bookList": ".overflow", "bookUrl": ".vod-detail-bnt@a@href", "checkKeyWord": "https://www.huazidm.com/vodplay/5820-1-1.html", "coverUrl": "img@data-src", "kind": ".slide-info.3@a@text&&span.2:1@text", "lastChapter": "span.0@text", "name": "a.0@text"}, "ruleToc": {"chapterList": "@js:\nxu=(book.getVariable(\"custom\")==null||book.getVariable(\"custom\")==\"\")?\"0\":book.getVariable(\"custom\");\na=\nresult=java.getElements('.anthology-list-play.'+xu+'@li@a')", "chapterName": "text", "chapterUrl": "href"}, "searchUrl": "/vodsearch/{{key}}----------{{page}}---.html", "weight": 0}
+   ,
+  {
+    "bookSourceGroup" : "",
+    "ruleExplore" : {
+
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : "@js:\ndata = JSON.parse(result).data;\njsonData = JSON.parse(decrypt(data)).json\nurl = JSON.parse(jsonData).url;\n\/\/java.log(url);\njava.startBrowser(url,chapter.title);\njava.toast('\\n正在加载视频，请耐心等候');\n' 【刷新正文】或【点击章节链接】跳转播放\\n🔗播放链接:\\n'+url;",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "\/api.php\/getappapi.index\/searchList,{\n\t\"body\": \"page={{page}}&type_id=0&keywords={{encodeURI(key)}}\",\n\t\"method\": \"POST\"\n}",
+    "ruleSearch" : {
+      "author" : "vod_actor",
+      "bookList" : "<js>\ndata = JSON.parse(result).data;\nresult = decrypt(data);\n<\/js>\nsearch_list[*]",
+      "lastChapter" : "vod_remarks",
+      "name" : "vod_name",
+      "intro" : "vod_blurb",
+      "coverUrl" : "vod_pic",
+      "checkKeyWord" : "勇者",
+      "bookUrl" : "\/api.php\/getappapi.index\/vodDetail,{\n\t\"body\": \"vod_id={{$.vod_id}}\",\n\t\"method\": \"post\"\n\t}",
+      "kind" : "评分:{{$.vod_score}}\n{{$.vod_year}}\n{{$.vod_area}}\n{{$.vod_lang}}\n{{$.vod_class}}"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+
+    },
+    "loginUi" : "",
+    "jsLib" : "const headers = {\n    \"app-version-code\": \"402\",\n    \"app-user-device-id\": \"27b6ffc811c093267a6a40befcd8e00ec\",\n    \"user-agent\": \"okhttp\/3.14.9\"\n};\n\nfunction decrypt(c){\n\t  const  { java } = this;\n    \treturn java.createSymmetricCrypto(\"AES\/CBC\/PKCS5Padding\",\"nKfZ8KX6JTNWRzTD\", \"nKfZ8KX6JTNWRzTD\").decryptStr(c);\n}",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "name",
+      "chapterUrl" : "url\n@js:\nbody = 'token=&parse_api=c21793af52e31c3d39631d3652ec267b&url=' + java.encodeURI(java.createSymmetricCrypto(\"AES\/CBC\/PKCS5Padding\",\"nKfZ8KX6JTNWRzTD\", \"nKfZ8KX6JTNWRzTD\").encryptBase64(result));\n`\/api.php\/getappapi.index\/vodParse,{\"body\": \"${body}\",\"method\": \"post\"}`;",
+      "chapterList" : "<js>\ndata = JSON.parse(result).data;\nresult = decrypt(data);\n<\/js>\n$..urls[*]"
+    },
+    "bookSourceUrl" : "https:\/\/www.gugu3.com",
+    "key" : "https:\/\/www.gugu3.com",
+    "lastUpdateTime" : 1754736383253,
+    "customOrder" : 1,
+    "bookSourceType" : 0,
+    "enabled" : true,
+    "header" : "@js:JSON.stringify(headers);",
+    "variableComment" : "",
+    "bookSourceComment" : "8.9@ys4568",
+    "bookSourceName" : "❇️咕咕番",
+    "respondTime" : 180000,
+    "exploreUrl" : "",
+    "enabledCookieJar" : false,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "",
+    "ruleExplore" : {
+
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : "<js>\nresult=java.hexDecodeToString(result)\n$=java.get(result,{}).headers();\nu = $.Location||$.location;\nif(book.durChapterIndex == chapter.index) {\njava.startBrowser(`data:text\/html;charset=utf-8,<html><title>${chapter.title}<\/title><style>body {background-color: black;} video {position: fixed; top: 0; left: 0; width: 100%; height: 100%;}<\/style><body><video controls><source src=\"${u}\" type=\"video\/mp4\"><\/video><\/body><\/html>`, chapter.title)\n    java.toast('正在加载视频\\n请耐心等待')\n    '【刷新正文】播放\\n直链:\\n' + u}else {\n\n    '【刷新正文】播放\\n直链:\\n' + u }\n<\/js>",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "\/search.php?name={{key}}&page={{page}}",
+    "ruleSearch" : {
+      "coverUrl" : "img@src",
+      "bookUrl" : "a.0@href",
+      "checkKeyWord" : "萌宝",
+      "bookList" : ".book-card",
+      "name" : "h3@text"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "coverUrl" : "img@src",
+      "intro" : ".desc@p@text",
+      "name" : ".desc@h2@text"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "text",
+      "chapterUrl" : "data-video-id##^##https:\/\/ss.apps.dj\/play.php?video_id=\n@js:`data:;base64,{{java.base64Encode(result)}},{\"type\":\"null\"}`",
+      "chapterList" : ".episode-item"
+    },
+    "bookSourceUrl" : "https:\/\/ss.apps.dj",
+    "key" : "https:\/\/ss.apps.dj",
+    "lastUpdateTime" : 1750671165464,
+    "customOrder" : 2,
+    "bookSourceType" : 0,
+    "enabled" : true,
+    "header" : "{\"User-Agent\":\"Mozilla\/5.0 (Linux; U; Android 13; zh-Hans-CN; PFJM10 Build\/TP1A.220905.001) AppleWebKit\/537.36 (KHTML, like Gecko) Version\/4.0 Chrome\/135.0.4896.58 Quark\/6.13.6.581 Mobile Safari\/537.36\",\"Accept-Language\":\"zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7\"}",
+    "variableComment" : "",
+    "bookSourceComment" : "",
+    "bookSourceName" : "短剧合集",
+    "respondTime" : 180000,
+    "exploreUrl" : "",
+    "enabledCookieJar" : false,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "API",
+    "ruleExplore" : {
+
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : "<js>\n    var video_url = JSON.parse(result).data.url;\n    java.log(video_url)\n    var b64 = java['base64Encode'](`\n    <html>\n\n    <head>\n        <title>${chapter.title}<\/title>\n        <meta name=\"viewport\" content=\"width=device-width\">\n        <style>\n            body {\n                margin: 0;\n                font-family: Arial, sans-serif;\n                background: linear-gradient(135deg, #ece9e6, #ffffff);\n                display: flex;\n                flex-direction: column;\n                align-items: center;\n                justify-content: flex-start;\n                padding: 20px;\n            }\n\n            .container {\n                width: 100%;\n                max-width: 800px;\n                background: #fff;\n                border-radius: 10px;\n                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);\n                overflow: hidden;\n                margin-bottom: 20px;\n            }\n\n            h3 {\n                margin: 0;\n                padding: 10px 20px;\n                font-size: 0.9em;\n                background: #333;\n                color: #fff;\n                border-radius: 10px 10px 0 0;\n            }\n\n            .video-container {\n                width: 100%;\n                background: #000;\n                position: relative;\n            }\n\n            video {\n                width: 100%;\n                height: auto;\n                display: block;\n            }\n\n            .info-container {\n                padding: 20px;\n            }\n\n            .info-container p {\n                margin: 10px 0;\n                color: #555;\n            }\n\n            .info-container p span {\n                font-weight: bold;\n                color: #000;\n            }\n        <\/style>\n    <\/head>\n\n    <body>\n        <div class=\"container\">\n            <h3>{{book.name}}<\/h3>\n            <div class=\"video-container\">\n                <video id=\"video\" src=\"${video_url}\" controls><\/video>\n            <\/div>\n        <\/div>\n        <script>\n            \/\/ 获取视频元素\n            const video = document.getElementById('video');\n            let touchStartX = 0;\n            let touchStartY = 0;\n            let touchStartTime = 0;\n            let isLongPress = false;\n            \/\/ 滑动快进\n            video.addEventListener('touchstart', (e) => {\n                touchStartX = e.touches[0].clientX;\n                touchStartY = e.touches[0].clientY;\n                touchStartTime = Date.now();\n                isLongPress = false;\n            });\n            video.addEventListener('touchmove', (e) => {\n                const deltaX = e.touches[0].clientX - touchStartX;\n                const deltaY = e.touches[0].clientY - touchStartY;\n                \/\/ 如果是水平滑动，且未进入长按状态\n                if (Math.abs(deltaX) > Math.abs(deltaY) && !isLongPress) {\n                    const duration = video.duration;\n                    const seekTime = video.currentTime + (deltaX \/ 50); \/\/ 每滑动100px快进1秒\n                    video.currentTime = Math.min(Math.max(seekTime, 0), duration);\n                }\n                e.preventDefault(); \/\/ 防止默认行为（如页面滚动）\n            });\n            \/\/ 长按快进\n            video.addEventListener('touchend', (e) => {\n                const touchEndTime = Date.now();\n                const touchDuration = touchEndTime - touchStartTime;\n                \/\/ 如果长按时间超过500ms，进入长按快进状态\n                if (touchDuration > 500) {\n                    isLongPress = true;\n                    \/\/ 在长按状态下，根据滑动距离快进\n                    const deltaX = e.changedTouches[0].clientX - touchStartX;\n                    const duration = video.duration;\n                    const seekTime = video.currentTime + (deltaX \/ 100); \/\/ 每滑动100px快进1秒\n                    video.currentTime = Math.min(Math.max(seekTime, 0), duration);\n                }\n                else {\n                    isLongPress = false;\n                }\n            });\n        <\/script>\n    <\/body>\n\n    <\/html> `);\n    baseUrl = 'data:text\/html;base64,' + b64;\n    java.startBrowser(baseUrl,chapter.title);\n    java['toast']('正在加载视频\\n视频加载较慢，请耐心等待');'【刷新正文】播放\\n✅直链:\\n' +`${video_url}`;\n<\/js>",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "<js>url = api() +\"name={{key}}&page={{page}}\"<\/js>",
+    "ruleSearch" : {
+      "author" : "author",
+      "bookList" : "data",
+      "name" : "title",
+      "intro" : "intro",
+      "coverUrl" : "cover",
+      "checkKeyWord" : "乖乖女",
+      "bookUrl" : "<js>bookUrl=api() +\"&book_id={{$.book_id}}\"<\/js>",
+      "kind" : "type"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "tocUrl" : "<js>bookUrl=api()+\"book_id={{$.book_id}}\"<\/js>"
+    },
+    "loginUi" : "",
+    "jsLib" : "function api() {\n return \"https:\/\/api.cenguigui.cn\/api\/duanju\/api.php?\"\n}",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "$.title",
+      "chapterUrl" : "<js>bookUrl=api()+\"video_id={{$.video_id}}\"<\/js>",
+      "chapterList" : "$.data"
+    },
+    "bookSourceUrl" : "红果短剧\n接口来源:笒鬼鬼\n书源:HMuSeaB\n2025-8-5",
+    "key" : "红果短剧\n接口来源:笒鬼鬼\n书源:HMuSeaB\n2025-8-5",
+    "lastUpdateTime" : 1754491228953,
+    "customOrder" : 3,
+    "bookSourceType" : 0,
+    "enabled" : true,
+    "header" : "",
+    "variableComment" : "",
+    "bookSourceComment" : "",
+    "bookSourceName" : "红果短剧(鬼鬼)",
+    "respondTime" : 180000,
+    "exploreUrl" : "",
+    "enabledCookieJar" : true,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "_漫画",
+    "ruleExplore" : {
+
+    },
+    "weight" : 54,
+    "ruleContent" : {
+      "content" : "id.bofang_box@script.0@all##.*url\":\"(.*)\",\"url_next\":.*##$1\n@js:\nresult=unescape(java.base64Decode(result))\nresult=\"http:\/\/www.qimiqimi.net\/jiexi\/?url=\"+result\nif(book.durChapterIndex==chapter.index){\n\t\tjava.startBrowser(result,title)\n\t\tjava.toast('正在加载视频\\n视频加载较慢，请耐心等待')\n\t}\n'【刷新正文】播放\\n✅直链:\\n'+result",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "\/vod\/search.html?wd={{key}}",
+    "ruleSearch" : {
+      "author" : "dl.0@dd@text",
+      "bookList" : "class.show-list@li",
+      "lastChapter" : "dl.1@dd@text",
+      "wordCount" : "class.play-txt@em@text",
+      "intro" : "{{\"Ⓜ️奇奇动漫\"}}",
+      "coverUrl" : "img@src",
+      "kind" : "dl.3@dd@text",
+      "bookUrl" : "a.0@href",
+      "name" : "h2@text"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "kind" : "class.info@dl.-3@dd@text## ##,"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterUrl" : "href",
+      "chapterList" : "<js>\nall=\"\"\n\n\/\/线路个数\nlen=java.getElements('class.down-title@h2').length\n\nfor(i=1;i<=len;i++){\n\t\n\t\/\/获取线路名称\nfrom=java.getElements('class.down-title@h2')[i-1].text()\n\n\/\/获取线路的播放列表\nres=java.getElements('class.video_list')[i-1]\n\n\/\/把线路名称插入列表里，在更新时间那里显示\nres=JSON.stringify(res).replace(\/<\\\/a>\/g,'<p>'+'🎬'+from+'<\/p><\/a>')\n\nall+=JSON.parse(res)\n}\nreturn all\n<\/js>\nclass.video_list@a",
+      "updateTime" : "p@text",
+      "chapterName" : "ownText"
+    },
+    "bookSourceUrl" : "http:\/\/www.qimiqimi.net\/",
+    "key" : "http:\/\/www.qimiqimi.net\/",
+    "lastUpdateTime" : 1719512919731,
+    "customOrder" : 373,
+    "bookSourceType" : 1,
+    "enabled" : true,
+    "header" : "{\n\t\"Referer\":\"http:\/\/www.qimiqimi.net\/\"\n}",
+    "variableComment" : "",
+    "bookSourceComment" : "",
+    "bookSourceName" : "奇米动漫",
+    "respondTime" : 9100,
+    "exploreUrl" : "",
+    "enabledCookieJar" : true,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "_漫画",
+    "ruleExplore" : {
+
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : ".content@script@all\n@js:\nresult=result.match(\/var player_aaaa=.*?url\":\"(.*)\",\"url_next\/)[1]\nresult=\"https:\/\/danmu.yhdmjx.com\/m3u8.php?url=\"+result\nif(book.durChapterIndex==chapter.index){\n\t\tjava.startBrowser(result,title)\n\t\tjava.toast('正在加载视频\\n视频加载较慢，请耐心等待')\n\t}\n'【刷新正文】播放\\n✅直链:\\n'+result",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "\/search\/-------------.html?wd={{key}}&page=1",
+    "ruleSearch" : {
+      "bookList" : "class.cell blockdif2",
+      "kind" : "class.cell_imform_kv.1@text##类型： ",
+      "wordCount" : "class.newname@text",
+      "intro" : "class.cell_imform_desc@text",
+      "coverUrl" : "img@src",
+      "checkKeyWord" : "俄语",
+      "name" : "class.cell_imform_name@text",
+      "bookUrl" : "a@href"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "author" : "author",
+      "tocUrl" : "url",
+      "lastChapter" : "lastchapter",
+      "canReName" : "1",
+      "intro" : "intro",
+      "coverUrl" : "cover",
+      "kind" : "kind",
+      "name" : "name",
+      "init" : "<js>\nname = java.getString(\"h4@text\")\n\n\nauthor = java.getString(\"class.detail_imform_value.0@text\") \n\n\nkind = java.getString(\"class.detail_imform_value.-1@text\").replace(\"\\\/\",\",\")\n\n\nlastchapter = \"\" \n\n\ni = java.getString(\"class.detail_imform_desc_pre@html\")\n\n\nv = book.getVariable(\"custom\") !=\"\" ? book.getVariable(\"custom\") : \"0\"\n\n\nv = parseInt(v)\n\n\nt = java.getStringList(\"#menu0@li@text\")\n\n\nUrls = java.getElements(\"#main0@div@ul\"); \n\n\nif(v >= t.length || v < 0) { v = Math.floor(Math.random() * t.length); }\n\n\nurls = Urls[v].select('li')\n\n\njava.put(\"list\", urls)\n\n\nn = \"\"\n\n\nfor (o = 0; o < t.length; o++) {\n  \n  urls = Urls[o].select('li')\n\n  f = \"❤序号🔺\" + o + \"🔻【\" + t[o] + \"】 \\n路线：\" + t[o] + \" \\n最新章节：第\" + urls.length + \"集\\n\"\n  n += f\n}\n\n\nusage = \"\\n📌使用说明： 根据序号设置书籍变量来切换来源(默认0)，若填写数字超出接口范围，会随机调用\\n\"\n\n\ncurrentSource = \"🎯当前源：序号🔺\" + v + \"🔻【\" + t[v] + \"】 (默认)\\n\"\n\n\nintro = i + \"\\n\" + usage + currentSource + n\n\n\ncover = java.getString(\"class.blockcontent.0@img@src\")\n\nurl = \"\"\n\n\nJSON.stringify({\n  name: name,\n  author: author,\n  kind: kind,\n  lastchapter: lastchapter,\n  intro: intro,\n  cover: cover,\n  url: url\n})\n\n<\/js>"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "text",
+      "chapterUrl" : "href##$##,{\"webView\": true}",
+      "chapterList" : "@js:\nlist = org.jsoup.Jsoup.parse(java.get('list'))\nvar lis = []\nvar l = list.select('a');\nfor (var i = 0; i < l.length; i++) {\n    var href = l[i].attr('href');\n    var text = l[i].text();\n    lis.push({ href: href, text: text });\n}\nlis"
+    },
+    "bookSourceUrl" : "https:\/\/www.ntdm9.com\/",
+    "key" : "https:\/\/www.ntdm9.com\/",
+    "lastUpdateTime" : 1740790518196,
+    "customOrder" : 998,
+    "bookSourceType" : 0,
+    "enabled" : true,
+    "header" : "",
+    "variableComment" : "",
+    "bookSourceComment" : "\/\/ Error: Failed to connect to www.ntdm9.com\/127.0.0.1:443\n\n感谢 @柚屿.  提供方法\nby天天的鸟蛋蛋 修改简介\n提供的原方法\n<js>\nname = java.getString(\"h1@text\")\nauthor = java.getString(\"class.module-info-item-content.0@a@text\") \nkind = java.getString(\"class.module-info-tag@text\").replace(\"\\\/\",\",\") \nlastchapter = java.getString(\"class.module-info-item-content.3@text\").replace(\"更新至\",\"\") \ni = java.getString(\"class.module-info-introduction-content@text\").replace(\"　　\",\"　　简介：\")\nt = java.getStringList(\"#y-playList@span@text\")\nr = java.getStringList(\"#y-playList@small@text\")\nv = book.getVariable(\"custom\") !=\"\" ? book.getVariable(\"custom\") : \"0\"\nif(v > t.length || v < 0) { v = Math.floor(Math.random() * n.length); }\njava.put(\"v\",v)\nn = \"接口: \"\nfor (o = 0; o < t.length; o++) {\n  f = t[o] + \"(共 \" + r[o] + \" 集)\" + \"，\"\n  n += f\n}\nintro = i + \"\\n\" + n + \"\\n注:填写书籍变量，刷新详情页切换正文接口,默认接口为0，若填写数字超出接口范围，会随机调用。\\n当前接口: \" + t[v] + \"  共 \"+r[v]+\" 集\"\ncover = java.getString(\"class.module-item-pic.0@img@data-original\") \nurl = \"\"\nJSON.stringify({\n  name: name,\n  author: author,\n  kind: kind,\n  lastchapter: lastchapter,\n  intro: intro,\n  cover: cover,\n  url: url\n})\n<\/js>",
+    "bookSourceName" : "NT动漫",
+    "respondTime" : 1819,
+    "exploreUrl" : "[{\"title\":\"NT动漫\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},\n{\"title\":\"日本动漫\",\"url\":\"\/type\/riben.html\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},\n{\"title\":\"搞笑\",\"url\":\"\/show\/riben---%E6%90%9E%E7%AC%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"运动\",\"url\":\"\/show\/riben---%E8%BF%90%E5%8A%A8--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"励志\",\"url\":\"\/show\/riben---%E5%8A%B1%E5%BF%97--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"热血\",\"url\":\"\/show\/riben---%E7%83%AD%E8%A1%80--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"战斗\",\"url\":\"\/show\/riben---%E6%88%98%E6%96%97--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"竞技\",\"url\":\"\/show\/riben---%E7%AB%9E%E6%8A%80--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"校园\",\"url\":\"\/show\/riben---%E6%A0%A1%E5%9B%AD--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"青春\",\"url\":\"\/show\/riben---%E9%9D%92%E6%98%A5--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"爱情\",\"url\":\"\/show\/riben---%E7%88%B1%E6%83%85--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"冒险\",\"url\":\"\/show\/riben---%E5%86%92%E9%99%A9--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"后宫\",\"url\":\"\/show\/riben---%E5%90%8E%E5%AE%AB--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"百合\",\"url\":\"\/show\/riben---%E7%99%BE%E5%90%88--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"治愈\",\"url\":\"\/show\/riben---%E6%B2%BB%E6%84%88--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"萝莉\",\"url\":\"\/show\/riben---%E8%90%9D%E8%8E%89--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"魔法\",\"url\":\"\/show\/riben---%E9%AD%94%E6%B3%95--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"悬疑\",\"url\":\"\/show\/riben---%E6%82%AC%E7%96%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"推理\",\"url\":\"\/show\/riben---%E6%8E%A8%E7%90%86--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"奇幻\",\"url\":\"\/show\/riben---%E5%A5%87%E5%B9%BB--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"科幻\",\"url\":\"\/show\/riben---%E7%A7%91%E5%B9%BB--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"游戏\",\"url\":\"\/show\/riben---%E6%B8%B8%E6%88%8F--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"神魔\",\"url\":\"show\/riben---%E7%A5%9E%E9%AD%94--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"恐怖\",\"url\":\"\/show\/riben---%E6%81%90%E6%80%96--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"血腥\",\"url\":\"\/show\/riben---%E8%A1%80%E8%85%A5--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"机战\",\"url\":\"\/show\/riben---%E6%9C%BA%E6%88%98--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"战争\",\"url\":\"\/show\/riben---%E6%88%98%E4%BA%89--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"犯罪\",\"url\":\"\/show\/riben---%E7%8A%AF%E7%BD%AA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"历史\",\"url\":\"\/show\/riben---%E5%8E%86%E5%8F%B2--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"社会\",\"url\":\"\/show\/riben---%E7%A4%BE%E4%BC%9A--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"职场\",\"url\":\"\/show\/riben---%E8%81%8C%E5%9C%BA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"剧情\",\"url\":\"\/show\/riben---%E5%89%A7%E6%83%85--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"伪娘\",\"url\":\"\/show\/riben---%E4%BC%AA%E5%A8%98--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"耽美\",\"url\":\"\/show\/riben---%E8%80%BD%E7%BE%8E--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"童年\",\"url\":\"\/show\/riben---%E7%AB%A5%E5%B9%B4--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"教育\",\"url\":\"\/show\/riben---%E6%95%99%E8%82%B2--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"亲子\",\"url\":\"\/show\/riben---%E4%BA%B2%E5%AD%90--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"真人\",\"url\":\"\/show\/riben---%E7%9C%9F%E4%BA%BA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"歌舞\",\"url\":\"\/show\/riben---%E6%AD%8C%E8%88%9E--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"肉番\",\"url\":\"\/show\/riben---%E8%82%89%E7%95%AA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"美少女\",\"url\":\"\/show\/riben---%E7%BE%8E%E5%B0%91%E5%A5%B3--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"轻小说\",\"url\":\"\/show\/riben---%E8%BD%BB%E5%B0%8F%E8%AF%B4--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"吸血鬼\",\"url\":\"\/show\/riben---%E5%90%B8%E8%A1%80%E9%AC%BC--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"女性向\",\"url\":\"\/show\/riben---%E5%A5%B3%E6%80%A7%E5%90%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"泡面番\",\"url\":\"\/show\/riben---%E6%B3%A1%E9%9D%A2%E7%95%AA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"欢乐向\",\"url\":\"\/show\/riben---%E6%AC%A2%E4%B9%90%E5%90%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"人气\",\"url\":\"\/show\/riben--hits---------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"评分\",\"url\":\"\/show\/riben--score---------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n\n{\"title\":\"中国动漫\",\"url\":\"\/type\/zhongguo.html\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},\n{\"title\":\"搞笑\",\"url\":\"\/show\/zhongguo---%E6%90%9E%E7%AC%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"运动\",\"url\":\"\/show\/zhongguo---%E8%BF%90%E5%8A%A8--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"励志\",\"url\":\"\/show\/zhongguo---%E5%8A%B1%E5%BF%97--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"热血\",\"url\":\"\/show\/zhongguo---%E7%83%AD%E8%A1%80--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"战斗\",\"url\":\"\/show\/zhongguo---%E6%88%98%E6%96%97--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"竞技\",\"url\":\"\/show\/zhongguo---%E7%AB%9E%E6%8A%80--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"校园\",\"url\":\"\/show\/zhongguo---%E6%A0%A1%E5%9B%AD--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"青春\",\"url\":\"\/show\/zhongguo---%E9%9D%92%E6%98%A5--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"爱情\",\"url\":\"\/show\/zhongguo---%E7%88%B1%E6%83%85--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"冒险\",\"url\":\"\/show\/zhongguo---%E5%86%92%E9%99%A9--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"后宫\",\"url\":\"\/show\/zhongguo---%E5%90%8E%E5%AE%AB--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"百合\",\"url\":\"\/show\/zhongguo---%E7%99%BE%E5%90%88--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"治愈\",\"url\":\"\/show\/zhongguo---%E6%B2%BB%E6%84%88--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"萝莉\",\"url\":\"\/show\/zhongguo---%E8%90%9D%E8%8E%89--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"魔法\",\"url\":\"\/show\/zhongguo---%E9%AD%94%E6%B3%95--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"悬疑\",\"url\":\"\/show\/zhongguo---%E6%82%AC%E7%96%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"推理\",\"url\":\"\/show\/zhongguo---%E6%8E%A8%E7%90%86--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"奇幻\",\"url\":\"\/show\/zhongguo---%E5%A5%87%E5%B9%BB--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"科幻\",\"url\":\"\/show\/zhongguo---%E7%A7%91%E5%B9%BB--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"游戏\",\"url\":\"\/show\/zhongguo---%E6%B8%B8%E6%88%8F--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"神魔\",\"url\":\"show\/zhongguo---%E7%A5%9E%E9%AD%94--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"恐怖\",\"url\":\"\/show\/zhongguo---%E6%81%90%E6%80%96--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"血腥\",\"url\":\"\/show\/zhongguo---%E8%A1%80%E8%85%A5--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"机战\",\"url\":\"\/show\/zhongguo---%E6%9C%BA%E6%88%98--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"战争\",\"url\":\"\/show\/zhongguo---%E6%88%98%E4%BA%89--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"犯罪\",\"url\":\"\/show\/zhongguo---%E7%8A%AF%E7%BD%AA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"历史\",\"url\":\"\/show\/zhongguo---%E5%8E%86%E5%8F%B2--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"社会\",\"url\":\"\/show\/zhongguo---%E7%A4%BE%E4%BC%9A--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"职场\",\"url\":\"\/show\/zhongguo---%E8%81%8C%E5%9C%BA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"剧情\",\"url\":\"\/show\/zhongguo---%E5%89%A7%E6%83%85--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"伪娘\",\"url\":\"\/show\/zhongguo---%E4%BC%AA%E5%A8%98--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"耽美\",\"url\":\"\/show\/zhongguo---%E8%80%BD%E7%BE%8E--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"童年\",\"url\":\"\/show\/zhongguo---%E7%AB%A5%E5%B9%B4--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"教育\",\"url\":\"\/show\/zhongguo---%E6%95%99%E8%82%B2--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"亲子\",\"url\":\"\/show\/zhongguo---%E4%BA%B2%E5%AD%90--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"真人\",\"url\":\"\/show\/zhongguo---%E7%9C%9F%E4%BA%BA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"歌舞\",\"url\":\"\/show\/zhongguo---%E6%AD%8C%E8%88%9E--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"肉番\",\"url\":\"\/show\/zhongguo---%E8%82%89%E7%95%AA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"美少女\",\"url\":\"\/show\/zhongguo---%E7%BE%8E%E5%B0%91%E5%A5%B3--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"轻小说\",\"url\":\"\/show\/zhongguo---%E8%BD%BB%E5%B0%8F%E8%AF%B4--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"吸血鬼\",\"url\":\"\/show\/zhongguo---%E5%90%B8%E8%A1%80%E9%AC%BC--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"女性向\",\"url\":\"\/show\/zhongguo---%E5%A5%B3%E6%80%A7%E5%90%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"泡面番\",\"url\":\"\/show\/zhongguo---%E6%B3%A1%E9%9D%A2%E7%95%AA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"欢乐向\",\"url\":\"\/show\/zhongguo---%E6%AC%A2%E4%B9%90%E5%90%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"人气\",\"url\":\"\/show\/zhongguo--hits---------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"评分\",\"url\":\"\/show\/zhongguo--score---------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"欧美动漫\",\"url\":\"\/type\/omei.html\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},\n{\"title\":\"搞笑\",\"url\":\"\/show\/omei---%E6%90%9E%E7%AC%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"运动\",\"url\":\"\/show\/omei---%E8%BF%90%E5%8A%A8--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"励志\",\"url\":\"\/show\/omei---%E5%8A%B1%E5%BF%97--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"热血\",\"url\":\"\/show\/omei---%E7%83%AD%E8%A1%80--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"战斗\",\"url\":\"\/show\/omei---%E6%88%98%E6%96%97--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"竞技\",\"url\":\"\/show\/omei---%E7%AB%9E%E6%8A%80--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"校园\",\"url\":\"\/show\/omei---%E6%A0%A1%E5%9B%AD--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"青春\",\"url\":\"\/show\/omei---%E9%9D%92%E6%98%A5--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"爱情\",\"url\":\"\/show\/omei---%E7%88%B1%E6%83%85--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"冒险\",\"url\":\"\/show\/omei---%E5%86%92%E9%99%A9--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"后宫\",\"url\":\"\/show\/omei---%E5%90%8E%E5%AE%AB--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"百合\",\"url\":\"\/show\/omei---%E7%99%BE%E5%90%88--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"治愈\",\"url\":\"\/show\/omei---%E6%B2%BB%E6%84%88--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"萝莉\",\"url\":\"\/show\/omei---%E8%90%9D%E8%8E%89--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"魔法\",\"url\":\"\/show\/omei---%E9%AD%94%E6%B3%95--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"悬疑\",\"url\":\"\/show\/omei---%E6%82%AC%E7%96%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"推理\",\"url\":\"\/show\/omei---%E6%8E%A8%E7%90%86--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"奇幻\",\"url\":\"\/show\/omei---%E5%A5%87%E5%B9%BB--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"科幻\",\"url\":\"\/show\/omei---%E7%A7%91%E5%B9%BB--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"游戏\",\"url\":\"\/show\/omei---%E6%B8%B8%E6%88%8F--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"神魔\",\"url\":\"show\/omei---%E7%A5%9E%E9%AD%94--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"恐怖\",\"url\":\"\/show\/omei---%E6%81%90%E6%80%96--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"血腥\",\"url\":\"\/show\/omei---%E8%A1%80%E8%85%A5--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"机战\",\"url\":\"\/show\/omei---%E6%9C%BA%E6%88%98--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"战争\",\"url\":\"\/show\/omei---%E6%88%98%E4%BA%89--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"犯罪\",\"url\":\"\/show\/omei---%E7%8A%AF%E7%BD%AA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"历史\",\"url\":\"\/show\/omei---%E5%8E%86%E5%8F%B2--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"社会\",\"url\":\"\/show\/omei---%E7%A4%BE%E4%BC%9A--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"职场\",\"url\":\"\/show\/omei---%E8%81%8C%E5%9C%BA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"剧情\",\"url\":\"\/show\/omei---%E5%89%A7%E6%83%85--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"伪娘\",\"url\":\"\/show\/omei---%E4%BC%AA%E5%A8%98--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"耽美\",\"url\":\"\/show\/omei---%E8%80%BD%E7%BE%8E--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"童年\",\"url\":\"\/show\/omei---%E7%AB%A5%E5%B9%B4--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"教育\",\"url\":\"\/show\/omei---%E6%95%99%E8%82%B2--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"亲子\",\"url\":\"\/show\/omei---%E4%BA%B2%E5%AD%90--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"真人\",\"url\":\"\/show\/omei---%E7%9C%9F%E4%BA%BA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"歌舞\",\"url\":\"\/show\/omei---%E6%AD%8C%E8%88%9E--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"肉番\",\"url\":\"\/show\/omei---%E8%82%89%E7%95%AA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"美少女\",\"url\":\"\/show\/omei---%E7%BE%8E%E5%B0%91%E5%A5%B3--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"轻小说\",\"url\":\"\/show\/omei---%E8%BD%BB%E5%B0%8F%E8%AF%B4--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"吸血鬼\",\"url\":\"\/show\/omei---%E5%90%B8%E8%A1%80%E9%AC%BC--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"女性向\",\"url\":\"\/show\/omei---%E5%A5%B3%E6%80%A7%E5%90%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"泡面番\",\"url\":\"\/show\/omei---%E6%B3%A1%E9%9D%A2%E7%95%AA--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"欢乐向\",\"url\":\"\/show\/omei---%E6%AC%A2%E4%B9%90%E5%90%91--------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"人气\",\"url\":\"\/show\/omei--hits---------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"评分\",\"url\":\"\/show\/omei--score---------\/{{page-1}}\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},]",
+    "enabledCookieJar" : true,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "影视 书源",
+    "ruleExplore" : {
+
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "payAction" : "",
+      "content" : "##\"url\":\"(.*)\",\"url_next\"##$1###@js:\nif(book.durChapterIndex==chapter.index){\n\t\tjava.startBrowser(result.replace(\/\\\\\/g,''),title)\n\t\tjava.toast('正在加载视频\\n视频加载较慢，请耐心等待')\n\t}\n'【刷新正文】播放\\n✅直链:\\n'+result",
+      "title" : "",
+      "webJs" : "",
+      "imageStyle" : "",
+      "replaceRegex" : "##\\",
+      "imageDecode" : "",
+      "sourceRegex" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "\/fqsansc\/{{key}}----------{{page}}---.html",
+    "ruleSearch" : {
+      "coverUrl" : "img@data-original",
+      "bookUrl" : "h4@a@href",
+      "checkKeyWord" : "断亲后",
+      "bookList" : "class.col8",
+      "kind" : ".text@text",
+      "name" : "h4@a@text"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+      "kind" : ".tag@a@text"
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "text",
+      "chapterUrl" : "href",
+      "chapterList" : "a[href^=\"\/fqsanpy\/\"]"
+    },
+    "bookSourceUrl" : "https:\/\/www.shanhuzs.com\/",
+    "key" : "https:\/\/www.shanhuzs.com\/",
+    "lastUpdateTime" : 1733523603492,
+    "customOrder" : 2261,
+    "bookSourceType" : 0,
+    "enabled" : true,
+    "header" : "",
+    "variableComment" : "",
+    "bookSourceComment" : "感谢关耳大大",
+    "bookSourceName" : "番茄短剧",
+    "respondTime" : 1257,
+    "exploreUrl" : "[{\"title\":\"女频恋爱\",\"url\":\"\/fqsansw\/5---女频恋爱-----{{page}}---.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"反转爽剧\",\"url\":\"\/fqsansw\/5---反转爽-----{{page}}---.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"脑洞悬疑\",\"url\":\"\/fqsansw\/5---脑洞悬疑-----{{page}}---.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"年代穿越\",\"url\":\"\/fqsansw\/5---年代穿越-----{{page}}---.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"古装仙侠\",\"url\":\"\/fqsansw\/5---古装仙侠-----{{page}}---.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"现代都市\",\"url\":\"\/fqsansw\/5---现代都市-----{{page}}---.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}}]",
+    "enabledCookieJar" : true,
+    "bookUrlPattern" : ""
+  },
+  {
+    "bookSourceGroup" : "_漫画",
+    "ruleExplore" : {
+
+    },
+    "weight" : 0,
+    "ruleContent" : {
+      "content" : "id.playleft@iframe@src\n@js:\nif(book.durChapterIndex==chapter.index){\n\t\tjava.startBrowser(result,title)\n\t\tjava.toast('正在加载视频\\n视频加载较慢，请耐心等待')\n\t}\n'<p>【刷新正文】播放<br>或者【点击章节链接】跳转到浏览器播放<\/p>'",
+      "title" : "",
+      "webJs" : "",
+      "payAction" : "",
+      "sourceRegex" : "",
+      "imageDecode" : "",
+      "imageStyle" : ""
+    },
+    "loginUrl" : "",
+    "searchUrl" : "\/search\/-------------.html?wd={{key}}&submit=",
+    "ruleSearch" : {
+      "bookList" : "class.myui-vodlist__media@li",
+      "lastChapter" : "class.pic-text@text",
+      "intro" : "p.3@ownText",
+      "coverUrl" : "a@data-original",
+      "kind" : "p.2@text##(分类|地区|年份)：##,",
+      "name" : "class.title@text",
+      "bookUrl" : "a.0@href"
+    },
+    "loginCheckJs" : "",
+    "enabledExplore" : true,
+    "ruleBookInfo" : {
+
+    },
+    "loginUi" : "",
+    "jsLib" : "",
+    "concurrentRate" : "",
+    "ruleToc" : {
+      "chapterName" : "text",
+      "chapterUrl" : "href##$##,{\"webView\": true}",
+      "chapterList" : "class.myui-content__list@li@a"
+    },
+    "bookSourceUrl" : "http:\/\/www.qdm8.com\/",
+    "key" : "http:\/\/www.qdm8.com\/",
+    "lastUpdateTime" : 1728333141989,
+    "customOrder" : 4650,
+    "bookSourceType" : 0,
+    "enabled" : true,
+    "header" : "",
+    "variableComment" : "",
+    "bookSourceComment" : "",
+    "bookSourceName" : "爱趣动漫",
+    "respondTime" : 1936,
+    "exploreUrl" : "",
+    "enabledCookieJar" : true,
+    "bookUrlPattern" : ""
+  }
+]
