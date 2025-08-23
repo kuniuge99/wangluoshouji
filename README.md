@@ -2,6 +2,8 @@
 
 ## 点击下方链接，直接下载链接
 
+在Safair可以“长按”下方链接，然后点击“下载链接文件”，然后导入应用
+
 以下JSON文件可直接点击下载：
 
 - [400+小说书源.json](https://raw.githubusercontent.com/kuniuge99/wangluoshouji/main/400%2B小说书源（沐云风）.json)
